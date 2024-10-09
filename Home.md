@@ -61,3 +61,77 @@ Once you press enter, the process may take some seconds to a few minutes. If the
 * Incorrect Usernames/IDs - Double check the entered username.
 * No embed sent on Discord - Double check your Webhook link, Discord API status. If the issue persists, it's likely because the profile's about me section has a lot of characters for Discord to print.
 * Error code 400 - Possible due to API outages. Try after some time.
+
+## User info (Extended)
+This code is generally used to check if the user is linked to any suspicious accounts which may hint to illegal/inappropriate behavior behind the scenes.
+Similar to the previous code, [you'll need to make a Discord Webhook](https://github.com/OdinsEyeRBLX/RobloxSafetyUtilities/wiki#how-to-make-a-discord-webhook).
+
+### Code Functioning
+This code returns lists of:
+1. User's Roblox Friends
+2. User's Terminated Followers
+3. User's Terminated Followings
+4. User's Terminated Friends
+
+The use? Seeing the usernames of terminated people linked to the profile go a long way in helping detect inappropriate accounts.
+
+**It is completely normal for the code to take some time to complete execution. Bigger the numbers, longer the time takes.**
+
+**Run the Python code, as the previous one.**
+
+Typically, you will get an embed within the Discord channel.
+
+![image](https://github.com/user-attachments/assets/3581f8ed-6774-4fe6-bddc-cf001bcf7e5a)
+
+**Note that the Terminated Followers and Terminated Followings may not be accurate for a high number. This is due to Python's slow processing speed and API request time limit.**
+
+If the embed is too big to send, i.e, exceeds the Discord character limit of 2,000 characters, you are given an option to make a text file.
+
+![image](https://github.com/user-attachments/assets/71fff788-5be8-477e-8c1a-27ee92215eb2)
+
+You should see a text file (.txt) appear in your folder. Open it.
+
+![image](https://github.com/user-attachments/assets/2445a38d-74fe-4578-8ff7-5f1bf2ea5e76)
+
+To save your storage space, you can save this text into pastebin or log it somewhere in Discord.
+
+## User-in-group Check
+This code checks if the Roblox user is in the group or not. If they are, the code returns true and also the rank of the user in the group. If not, it returns a false.
+
+Run the Python code and input the username, Roblox Group ID in the terminal.
+
+![image](https://github.com/user-attachments/assets/dc4eb2dc-ea85-4c6a-9348-f3663d1235d5)
+
+Just in case you don't know, this is part of the Roblox group link represents the Roblox group's ID.
+
+![image](https://github.com/user-attachments/assets/7bb24c96-c411-4ed1-a31e-f4b2d66f2fe2)
+
+
+## Group Checker
+Returns a list of users and their profile links with the provided group ID. 
+**Responses may be heavily delayed or not work at all if groups with a lot of members are used as input. Give the terminal a breather.**
+
+Run the python code and enter the group ID in the terminal.
+
+![image](https://github.com/user-attachments/assets/970635c9-569f-45f9-ba91-5457ee69c4cb)
+
+
+## NSFW Group Checker
+Checks if the given user is in a list of flagged NSFW/Inappropriate Roblox Groups. Returns the group links of the flagged groups the user is in, if found.
+
+![image](https://github.com/user-attachments/assets/4057f30e-3831-4b3c-9853-632c597e554a)
+
+While the group list is full of NSFW groups, there are many more out there which are not logged, you can add more group IDs into the list found in this section of the code ( `group_ids` ).
+
+
+Example of how you'd add it:
+
+`group_ids = [123, 1234, 12345]`
+
+Assume this is the default group IDs list. Just add more IDs as the syntax goes.
+
+`group_ids = [123, 1234, 12345, 123456, 1234567]`
+
+There. You have added 2 more group IDs to the list.
+
+![image](https://github.com/user-attachments/assets/64fab97d-3c4a-4a2b-8302-f8ca6a2f2542)
