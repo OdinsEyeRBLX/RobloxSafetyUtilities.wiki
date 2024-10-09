@@ -62,7 +62,7 @@ Once you press enter, the process may take some seconds to a few minutes. If the
 * No embed sent on Discord - Double check your Webhook link, Discord API status. If the issue persists, it's likely because the profile's about me section has a lot of characters for Discord to print.
 * Error code 400 - Possible due to API outages. Try after some time.
 
-## User info (Extended)
+## [User info (Extended)](https://github.com/OdinsEyeRBLX/RobloxSafetyUtilities/blob/main/Python/user_info_extended.py)
 This code is generally used to check if the user is linked to any suspicious accounts which may hint to illegal/inappropriate behavior behind the scenes.
 Similar to the previous code, [you'll need to make a Discord Webhook](https://github.com/OdinsEyeRBLX/RobloxSafetyUtilities/wiki#how-to-make-a-discord-webhook).
 
@@ -95,7 +95,7 @@ You should see a text file (.txt) appear in your folder. Open it.
 
 To save your storage space, you can save this text into pastebin or log it somewhere in Discord.
 
-## User-in-group Check
+## [User-in-group Check](https://github.com/OdinsEyeRBLX/RobloxSafetyUtilities/blob/main/Python/user-in-group-checker.py)
 This code checks if the Roblox user is in the group or not. If they are, the code returns true and also the rank of the user in the group. If not, it returns a false.
 
 Run the Python code and input the username, Roblox Group ID in the terminal.
@@ -107,7 +107,7 @@ Just in case you don't know, this is part of the Roblox group link represents th
 ![image](https://github.com/user-attachments/assets/7bb24c96-c411-4ed1-a31e-f4b2d66f2fe2)
 
 
-## Group Checker
+## [Group Checker](https://github.com/OdinsEyeRBLX/RobloxSafetyUtilities/blob/main/Python/group_checker.py)
 Returns a list of users and their profile links with the provided group ID. 
 **Responses may be heavily delayed or not work at all if groups with a lot of members are used as input. Give the terminal a breather.**
 
@@ -116,7 +116,7 @@ Run the python code and enter the group ID in the terminal.
 ![image](https://github.com/user-attachments/assets/970635c9-569f-45f9-ba91-5457ee69c4cb)
 
 
-## NSFW Group Checker
+## [NSFW Group Checker](https://github.com/OdinsEyeRBLX/RobloxSafetyUtilities/blob/main/Python/NSFW-groups-checker.py)
 Checks if the given user is in a list of flagged NSFW/Inappropriate Roblox Groups. Returns the group links of the flagged groups the user is in, if found.
 
 ![image](https://github.com/user-attachments/assets/4057f30e-3831-4b3c-9853-632c597e554a)
