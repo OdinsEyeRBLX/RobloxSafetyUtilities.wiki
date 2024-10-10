@@ -135,3 +135,16 @@ Assume this is the default group IDs list. Just add more IDs as the syntax goes.
 There. You have added 2 more group IDs to the list.
 
 ![image](https://github.com/user-attachments/assets/64fab97d-3c4a-4a2b-8302-f8ca6a2f2542)
+
+## [Terminated Friends Checker](https://github.com/OdinsEyeRBLX/RobloxSafetyUtilities/blob/main/Python/terminated-friends-checker.py)
+
+Generates a list of terminated friends of the given user within the terminal.
+Run the Python file, enter the username/ID of the user, and the code shall start generating list of terminated friends.
+
+![image](https://github.com/user-attachments/assets/ad8313c8-7b9a-4d78-9235-d77a945570e3)
+
+If the user does not have any terminated friends, the process will end without generating a list.
+
+![image](https://github.com/user-attachments/assets/384a527c-b7b7-47f0-8383-0dd7a16615de)
+
+
