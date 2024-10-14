@@ -148,3 +148,9 @@ If the user does not have any terminated friends, the process will end without g
 ![image](https://github.com/user-attachments/assets/384a527c-b7b7-47f0-8383-0dd7a16615de)
 
 
+## [Retrieve Groups](https://github.com/OdinsEyeRBLX/RobloxSafetyUtilities/blob/main/Python/retrieve-groups.py)
+
+Retrieves the group ID and link of all the Roblox groups a user is in.
+Comes VERY handy in listing ERP groups.
+
+![image](https://github.com/user-attachments/assets/72af54b8-5852-47d0-a1de-0b798f6d7148)
