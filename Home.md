@@ -108,12 +108,21 @@ Just in case you don't know, this is part of the Roblox group link represents th
 
 
 ## [Group Checker](https://github.com/OdinsEyeRBLX/RobloxSafetyUtilities/blob/main/Python/group_checker.py)
-Returns a list of users and their profile links with the provided group ID. 
+This code has been updated to better accommodate erp account hunting needs. 
+
+Copy paste the code, run it and enter the group ID. 
+
+1 -> Returns a list of flagged users, potentially ERP accounts (depending on the type of group you're looking at). You can save the list into a txt file by clicking 1.
+
+2 -> Returns a list of all users in the group.
+
 **Responses may be heavily delayed or not work at all if groups with a lot of members are used as input. Give the terminal a breather.**
 
-Run the python code and enter the group ID in the terminal.
 
 ![image](https://github.com/user-attachments/assets/970635c9-569f-45f9-ba91-5457ee69c4cb)
+
+![image](https://github.com/user-attachments/assets/a90a0ba7-9781-44ec-a895-ee4f3a14f3b4)
+
 
 
 ## [NSFW Group Checker](https://github.com/OdinsEyeRBLX/RobloxSafetyUtilities/blob/main/Python/NSFW-groups-checker.py)
